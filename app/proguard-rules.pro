@@ -1,0 +1,5 @@
+-keepattributes Signature
+-keepattributes *Annotation*
+-keep class kotlinx.serialization.** { *; }
+-keep class com.shaalevikas.app.data.remote.dto.** { *; }
+-dontwarn org.slf4j.**

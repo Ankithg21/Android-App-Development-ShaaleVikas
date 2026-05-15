@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#F6FBF7</color>
+    <string name="app_name">Shaale-Vikas</string>
+    <style name="Theme.ShaaleVikas" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_school_bridge</item>
+        <item name="android:windowSplashScreenBackground">#F6FBF7</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F6FBF7</item>
+        <item name="android:navigationBarColor">#F6FBF7</item>
+    </style>
+</resources>
