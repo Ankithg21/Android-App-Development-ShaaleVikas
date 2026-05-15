@@ -21,14 +21,6 @@ Shaale-Vikas is a production-ready Kotlin + Jetpack Compose Android app for a ru
 - `app/src/main/java/com/shaalevikas/app/ui/theme`: Material 3 theme
 - `supabase`: schema, RLS, storage, and seed SQL
 
-## Supabase Credentials
-
-The requested Supabase URL and anon key are in:
-
-`app/src/main/java/com/shaalevikas/app/utils/AppConstants.kt`
-
-For a public Android app, the anon key is expected to ship with the client, but all protection must come from Row Level Security policies. Rotate keys before production release if this project has been shared outside your team.
-
 ## Supabase Setup
 
 1. Open the Supabase SQL Editor.
